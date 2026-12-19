@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" role="img" aria-label="RoomFinder SL logo">
+  <rect width="48" height="48" rx="12" fill="#1F3A5F"/>
+  <path d="M10 22 24 11l14 11v15a2 2 0 0 1-2 2H12a2 2 0 0 1-2-2z" fill="#fff"/>
+  <rect x="16" y="23" width="6" height="6" rx="1" fill="#1F3A5F"/>
+  <rect x="26" y="23" width="6" height="6" rx="1" fill="#2A9D8F"/>
+  <rect x="21" y="31" width="6" height="8" rx="1" fill="#1F3A5F"/>
+</svg>
